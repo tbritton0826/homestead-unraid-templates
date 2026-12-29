@@ -13,6 +13,10 @@ ghcr.io/tbritton0826/homestead:latest
 The listing installs the Homestead Free preview for one owner and one active
 stream. Keep `/mnt/user/appdata/homestead` backed up before updating.
 
+## Family Calendar in 0.6.8.68
+
+Update the container using the existing image tag. Open Family → Calendar → Sources and refresh subscribed calendars to recalculate previously imported times. Existing storage mappings are unchanged. Pair with Homestead for iOS 3.24 for local event times, weekly navigation and schedule review on mobile.
+
 ## Persistent recipes
 
 The template maps `/mnt/user/Recipes` to `/media/recipes` and sets
